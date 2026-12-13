@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechMouse - Gaming Gear</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="logo">
+            <span>🖱️</span>
+            <div>
+                <h2>Tech<span>Mouse</span></h2>
+                <p>Play Better. Aim Higher.</p>
+            </div>
+        </div>
+
+        <div class="search">
+            <input type="text" placeholder="🔍  Tìm kiếm chuột gaming...">
+        </div>
+
+        <div class="header-right">
+            <div>♙ Đăng nhập / Đăng ký</div>
+            <a href="#cart-panel" class="cart-btn">🛒 Giỏ hàng</a>
+        </div>
+    </header>
+
+    <!-- MAIN -->
+    <main class="main">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+            <div class="active">🏠 Trang chủ</div>
+            <div>🎮 Chuột Gaming</div>
+            <div>⌨️ Bàn Phím Gaming</div>
+            <div>🎧 Tai Nghe Gaming</div>
+            <div>▣ Lót Chuột</div>
+            <div>🏷️ Khuyến mãi</div>
+        </aside>
+
+        <!-- CONTENT -->
+        <section class="content">
+
+            <!-- BANNER -->
+            <div class="banner">
+                <div class="banner-text">
+                    <span>CHUỘT GAMING</span>
+                    <h1>HIỆU NĂNG VƯỢT TRỘI</h1>
+                    <h1 class="purple">CHIẾN GAME CỰC ĐỈNH</h1>
+                    <button>MUA NGAY →</button>
+                </div>
+
+                <div class="banner-mouse">🖱️</div>
+            </div>
+
+            <!-- BENEFITS -->
+            <div class="benefits">
+                <div>
+                    <h2>🚚</h2>
+                    <section>
+                        <h3>Miễn phí vận chuyển</h3>
+                        <p>Cho đơn từ 500.000đ</p>
+                    </section>
+                </div>
+
+                <div>
+                    <h2>🛡️</h2>
+                    <section>
+                        <h3>Bảo hành chính hãng</h3>
+                        <p>Lên đến 24 tháng</p>
+                    </section>
+                </div>
+
+                <div>
+                    <h2>↩️</h2>
+                    <section>
+                        <h3>Đổi trả dễ dàng</h3>
+                        <p>Trong 7 ngày</p>
+                    </section>
+                </div>
+
+                <div>
+                    <h2>🎧</h2>
+                    <section>
+                        <h3>Hỗ trợ 24/7</h3>
+                        <p>Luôn sẵn sàng</p>
+                    </section>
+                </div>
+            </div>
+
+            <!-- PRODUCTS + LỌC THUẦN HTML/CSS -->
+            <div class="product-title">
+                <h2>Sản phẩm nổi bật</h2>
+                <a href="#">Xem tất cả →</a>
+            </div>
+
+            <div class="css-filter-wrap">
+                <input type="radio" name="brandFilter" id="f-all" checked hidden>
+                <input type="radio" name="brandFilter" id="f-logitech" hidden>
+                <input type="radio" name="brandFilter" id="f-razer" hidden>
+                <input type="radio" name="brandFilter" id="f-pulsar" hidden>
+                <input type="radio" name="brandFilter" id="f-steelseries" hidden>
+
+                <div class="filter-tabs">
+                    <label for="f-all">Tất cả</label>
+                    <label for="f-logitech">Logitech</label>
+                    <label for="f-razer">Razer</label>
+                    <label for="f-pulsar">Pulsar</label>
+                    <label for="f-steelseries">SteelSeries</label>
+                </div>
+
+                <div class="products">
+                    <div class="product" data-brand="logitech">
+                        <span class="sale">-20%</span>
+                        <div class="product-img">
+                            <img src="images/g502-hero.png" alt="Logitech G502 Hero">
+                        </div>
+                        <h3>Logitech G502 Hero</h3>
+                        <div class="price">1.590.000đ</div>
+                        <p class="old-price">1.990.000đ</p>
+                        <button>🛒 Thêm vào giỏ</button>
+                    </div>
+
+                    <div class="product" data-brand="razer">
+                        <span class="sale">-15%</span>
+                        <div class="product-img">
+                            <img src="images/deathadder-v3.png" alt="Razer DeathAdder V3">
+                        </div>
+                        <h3>Razer DeathAdder V3</h3>
+                        <div class="price">2.390.000đ</div>
+                        <p class="old-price">2.790.000đ</p>
+                        <button>🛒 Thêm vào giỏ</button>
+                    </div>
+
+                    <div class="product" data-brand="pulsar">
+                        <div class="product-img">
+                            <img src="images/pulsar-x2v2.png" alt="Pulsar X2V2">
+                        </div>
+                        <h3>Pulsar X2V2</h3>
+                        <div class="price">2.990.000đ</div>
+                        <p class="old-price"></p>
+                        <button>🛒 Thêm vào giỏ</button>
+                    </div>
+
+                    <div class="product" data-brand="steelseries">
+                        <span class="sale">-20%</span>
+                        <div class="product-img">
+                            <img src="images/rival-3.png" alt="SteelSeries Rival 3">
+                        </div>
+                        <h3>SteelSeries Rival 3</h3>
+                        <div class="price">1.290.000đ</div>
+                        <p class="old-price">1.590.000đ</p>
+                        <button>🛒 Thêm vào giỏ</button>
+                    </div>
+
+                    <div class="product" data-brand="logitech">
+                        <span class="sale">-20%</span>
+                        <div class="product-img">
+                            <img src="images/g-pro-x3.png" alt="Logitech G PRO X3">
+                        </div>
+                        <h3>Logitech G PRO X3</h3>
+                        <div class="price">3.800.000đ</div>
+                        <p class="old-price">4.790.000đ</p>
+                        <button>🛒 Thêm vào giỏ</button>
+                    </div>
+
+                    <div class="product" data-brand="logitech">
+                        <div class="product-img">
+                            <img src="images/g102-gen2.png" alt="Logitech G102 Gen 2 Lightsync">
+                        </div>
+                        <h3>Logitech G102 Gen 2 Lightsync</h3>
+                        <div class="price">390.000đ</div>
+                        <p class="old-price"></p>
+                        <button>🛒 Thêm vào giỏ</button>
+                    </div>
+
+                    <div class="product" data-brand="logitech">
+                        <div class="product-img">
+                            <img src="images/g203-lightsync.png" alt="Logitech G203 Lightsync RGB">
+                        </div>
+                        <h3>Logitech G203 Lightsync RGB</h3>
+                        <div class="price">420.000đ</div>
+                        <p class="old-price"></p>
+                        <button>🛒 Thêm vào giỏ</button>
+                    </div>
+
+                    <div class="product" data-brand="logitech">
+                        <div class="product-img">
+                            <img src="images/g304-white.png" alt="Logitech G304 Light Speed (Trắng)">
+                        </div>
+                        <h3>Logitech G304 Light Speed (Trắng)</h3>
+                        <div class="price">720.000đ</div>
+                        <p class="old-price"></p>
+                        <button>🛒 Thêm vào giỏ</button>
+                    </div>
+
+                    <div class="product" data-brand="razer">
+                        <div class="product-img">
+                            <img src="images/deathadder-essential.png" alt="Razer DeathAdder Essential">
+                        </div>
+                        <h3>Razer DeathAdder Essential</h3>
+                        <div class="price">367.000đ</div>
+                        <p class="old-price"></p>
+                        <button>🛒 Thêm vào giỏ</button>
+                    </div>
+
+                    <div class="product" data-brand="razer">
+                        <div class="product-img">
+                            <img src="images/razer-cobra.png" alt="Razer Cobra">
+                        </div>
+                        <h3>Razer Cobra</h3>
+                        <div class="price">599.999đ</div>
+                        <p class="old-price"></p>
+                        <button>🛒 Thêm vào giỏ</button>
+                    </div>
+
+                    <div class="product" data-brand="razer">
+                        <div class="product-img">
+                            <img src="images/orochi-v2-black.png" alt="Razer Orochi V2 (Đen)">
+                        </div>
+                        <h3>Razer Orochi V2 (Đen)</h3>
+                        <div class="price">890.000đ</div>
+                        <p class="old-price"></p>
+                        <button>🛒 Thêm vào giỏ</button>
+                    </div>
+
+                    <div class="product" data-brand="razer">
+                        <div class="product-img">
+                            <img src="images/viper-v3-hyperspeed.png" alt="Razer Viper V3 HyperSpeed">
+                        </div>
+                        <h3>Razer Viper V3 HyperSpeed</h3>
+                        <div class="price">1.199.999đ</div>
+                        <p class="old-price"></p>
+                        <button>🛒 Thêm vào giỏ</button>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <!-- GIỎ HÀNG & ĐẶT HÀNG -->
+    <div id="cart-panel" class="cart-overlay">
+        <div class="cart-box">
+            <div class="cart-header">
+                <h3>🛒 Giỏ hàng & Đặt hàng</h3>
+                <a href="#" class="close-cart" title="Đóng">×</a>
+            </div>
+
+            <div class="cart-items">
+                <div class="cart-item">
+                    <div>
+                        <strong>Logitech G502 Hero</strong>
+                        <p>Số lượng: 1</p>
+                    </div>
+                    <span class="cart-price">1.590.000đ</span>
+                </div>
+
+                <div class="cart-item">
+                    <div>
+                        <strong>Razer Cobra</strong>
+                        <p>Số lượng: 1</p>
+                    </div>
+                    <span class="cart-price">599.999đ</span>
+                </div>
+            </div>
+
+            <div class="cart-total">
+                <span>Tạm tính:</span>
+                <strong>2.189.999đ</strong>
+            </div>
+
+            <form id="orderForm" class="order-form">
+                <h4>Thông tin đặt hàng</h4>
+                <input type="text" id="customerName" placeholder="Họ và tên người nhận" required>
+                <input type="tel" id="customerPhone" placeholder="Số điện thoại" required>
+                <input type="text" id="customerAddress" placeholder="Địa chỉ giao hàng" required>
+                <select id="paymentMethod">
+                    <option>Thanh toán khi nhận hàng (COD)</option>
+                    <option>Chuyển khoản ngân hàng</option>
+                </select>
+                <button type="submit" class="order-submit">Xác nhận đặt hàng</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
